@@ -1,0 +1,29 @@
+﻿Cenário;Erro esperado (0 = nenhum);Respostas do motor;Resultado
+papéis acumuláveis;0;;Passou
+rascunho incompleto aceite;0;;Passou
+publicar sem campos mínimos;547;547,3621;Passou
+preparar dois conteúdos publicados;0;;Passou
+Asset isolado sem associação inicial;0;;Passou
+Asset isolado aceita primeira ligação;0;;Passou
+Asset isolado rejeita segunda ligação;51007;51007;Passou
+Asset transversal aceita várias ligações;0;;Passou
+Asset transversal rejeita par repetido;2627;2627,3621;Passou
+Não converter Asset com várias ligações para isolado;51008;51008;Passou
+voto positivo válido;0;;Passou
+voto duplicado;2601;2601,3621;Passou
+voto em rascunho;51004;51004;Passou
+voto sem alvo;547;547,3621;Passou
+voto com dois alvos;547;547,3621;Passou
+nova tentativa mantém histórico;0;;Passou
+tentativa com dois alvos;547;547,3621;Passou
+guardar decisão pendente;0;;Passou
+rejeição sem motivo;547;547,3621;Passou
+histórico recusa atualização;51001;51001;Passou
+histórico recusa eliminação;51001;51001;Passou
+sugestão válida;0;;Passou
+sugestão sem publicação direta;547;547,3621;Passou
+não editar proposta pendente;51006;51006;Passou
+comentário começa oculto;0;;Passou
+comentário novo não começa público;51002;51002;Passou
+inativar Owner preserva comentário;0;;Passou
+Owner inativo bloqueia novo comentário;51002;51002;Passou

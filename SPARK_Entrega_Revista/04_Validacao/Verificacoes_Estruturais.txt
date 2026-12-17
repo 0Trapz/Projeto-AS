@@ -1,0 +1,37 @@
+Verificações estruturais e testes de regras em espelho SQLite.
+O SQL Server e o Check Model nativo não são comprovados por estes testes.
+
+PASS — CDM IDs sem duplicação
+PASS — CDM referências internas resolvidas
+PASS — CDM seis diagramas
+PASS — CDM 35 objetos com símbolo e conectores válidos
+PASS — PDM IDs sem duplicação
+PASS — PDM referências internas resolvidas
+PASS — PDM seis diagramas
+PASS — PDM 35 objetos com símbolo e conectores válidos
+PASS — Os 35 nomes de objetos coincidem no CDM e PDM
+PASS — 84 relações conceptuais e 84 referências físicas
+PASS — Colunas, tipos, obrigatoriedade e PK do PDM conferidos
+PASS — Trinta e cinco CREATE TABLE sincronizados
+PASS — O SQL não tem DROP/TRUNCATE executável
+PASS — 84 relações: extremos e FK sincronizados nos três ficheiros
+PASS — Mesma conta acumula dois papéis
+PASS — Rascunho incompleto aceite sem publicação
+PASS — Use Case publicado sem campos de conteúdo rejeitado
+PASS — Asset isolado pode existir com zero ligações
+PASS — Asset isolado não aceita segunda associação
+PASS — Asset transversal aceita associações distintas
+PASS — Par Asset–Use Case repetido é recusado
+PASS — Voto duplicado recusado
+PASS — Voto em rascunho recusado
+PASS — Voto com zero alvos recusado
+PASS — Voto com dois alvos recusado
+PASS — Tentativa não pode apontar a dois alvos
+PASS — Ressubmissão mantém duas tentativas distintas
+PASS — Rejeição sem motivo recusada
+PASS — Histórico recusa atualização
+PASS — Histórico recusa eliminação
+PASS — Sugestão não admite publicação direta
+PASS — Comentário público de origem recusado
+PASS — Owner inativo: novo comentário recusado
+PASS — Owner inativo: histórico anterior mantém-se

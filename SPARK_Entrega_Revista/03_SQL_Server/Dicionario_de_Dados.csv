@@ -1,0 +1,237 @@
+﻿Módulo;Tabela;Coluna;Tipo;PK;FK;Aceita NULL;Alvo da FK
+Funcionalidades opcionais;AGENTSOURCEREFERENCE;REFERENCE_ID;int;Sim;;Não;
+Funcionalidades opcionais;AGENTSOURCEREFERENCE;MESSAGE_ID;int;;Sim;Não;CONVERSATIONMESSAGE.MESSAGE_ID
+Funcionalidades opcionais;AGENTSOURCEREFERENCE;USE_CASE_ID;int;;Sim;Sim;USECASE.USE_CASE_ID
+Funcionalidades opcionais;AGENTSOURCEREFERENCE;ASSET_ID;int;;Sim;Sim;ASSET.ASSET_ID
+Funcionalidades opcionais;AGENTSOURCEREFERENCE;MODEL_ID;int;;Sim;Sim;AIMODEL.MODEL_ID
+Ranking, formação e notícias;AIMODEL;MODEL_ID;int;Sim;;Não;
+Ranking, formação e notícias;AIMODEL;MODEL_NAME;nvarchar(150);;;Não;
+Ranking, formação e notícias;AIMODEL;PROVIDER;nvarchar(100);;;Não;
+Ranking, formação e notícias;AIMODEL;STRENGTHS;nvarchar(max);;;Não;
+Ranking, formação e notícias;AIMODEL;INPUT_USD_1M;decimal(12,4);;;Sim;
+Ranking, formação e notícias;AIMODEL;OUTPUT_USD_1M;decimal(12,4);;;Sim;
+Ranking, formação e notícias;AIMODEL;TYPICAL_COST_NOTES;nvarchar(500);;;Sim;
+Ranking, formação e notícias;AIMODEL;IBM_AUTH_STATUS;varchar(20);;;Não;
+Ranking, formação e notícias;AIMODEL;AUTHORIZATION_NOTES;nvarchar(max);;;Sim;
+Ranking, formação e notícias;AIMODEL;ACCESS_LOCATION;nvarchar(300);;;Não;
+Ranking, formação e notícias;AIMODEL;VERSION_NUMBER;int;;;Não;
+Ranking, formação e notícias;AIMODEL;UPDATED_AT;datetime2;;;Não;
+Ranking, formação e notícias;AIMODEL;UPDATED_BY_USER_ID;int;;Sim;Não;USER.USER_ID
+Ranking, formação e notícias;AIMODEL;IS_ACTIVE;bit;;;Não;
+Ranking, formação e notícias;AIMODEL;LOCKED_BY_USER_ID;int;;Sim;Sim;USER.USER_ID
+Ranking, formação e notícias;AIMODEL;LOCK_EXPIRES_AT;datetime2;;;Sim;
+Ranking, formação e notícias;AIMODELVERSION;VERSION_ID;int;Sim;;Não;
+Ranking, formação e notícias;AIMODELVERSION;MODEL_ID;int;;Sim;Não;AIMODEL.MODEL_ID
+Ranking, formação e notícias;AIMODELVERSION;VERSION_NUMBER;int;;;Não;
+Ranking, formação e notícias;AIMODELVERSION;CAPTURED_AT;datetime2;;;Não;
+Ranking, formação e notícias;AIMODELVERSION;EDITED_BY_USER_ID;int;;Sim;Não;USER.USER_ID
+Ranking, formação e notícias;AIMODELVERSION;SNAPSHOT;nvarchar(max);;;Não;
+Submissão e auditoria;APPROVAL;APPROVAL_ID;int;Sim;;Não;
+Submissão e auditoria;APPROVAL;SUBMISSION_ID;int;;Sim;Não;SUBMISSION.SUBMISSION_ID
+Submissão e auditoria;APPROVAL;ACTOR_USER_ID;int;;Sim;Sim;USER.USER_ID
+Submissão e auditoria;APPROVAL;ASSIGNEE_USER_ID;int;;Sim;Sim;USER.USER_ID
+Submissão e auditoria;APPROVAL;STEP_NAME;varchar(24);;;Não;
+Submissão e auditoria;APPROVAL;DECISION;varchar(16);;;Não;
+Submissão e auditoria;APPROVAL;OCCURRED_AT;datetime2;;;Não;
+Submissão e auditoria;APPROVAL;REJECTION_REASON;nvarchar(max);;;Sim;
+Submissão e auditoria;APPROVAL;COMMENTS;nvarchar(max);;;Sim;
+Submissão e auditoria;APPROVAL;IS_AUTO_GENERATED;bit;;;Não;
+Catálogo e reutilização;ASSET;ASSET_ID;int;Sim;;Não;
+Catálogo e reutilização;ASSET;OWNER_USER_ID;int;;Sim;Não;USER.USER_ID
+Catálogo e reutilização;ASSET;PRACTICE_ID;int;;Sim;Sim;PRACTICE.PRACTICE_ID
+Catálogo e reutilização;ASSET;SERVICE_LINE_ID;int;;Sim;Sim;SERVICELINE.SERVICE_LINE_ID
+Catálogo e reutilização;ASSET;PARENT_ASSET_ID;int;;Sim;Sim;ASSET.ASSET_ID
+Catálogo e reutilização;ASSET;DERIVED_FROM_SUGGESTION_ID;int;;Sim;Sim;IMPROVEMENTSUGGESTION.SUGGESTION_ID
+Catálogo e reutilização;ASSET;ASSET_TITLE;nvarchar(150);;;Sim;
+Catálogo e reutilização;ASSET;DESCRIPTION;nvarchar(max);;;Sim;
+Catálogo e reutilização;ASSET;ASSET_TYPE;varchar(25);;;Sim;
+Catálogo e reutilização;ASSET;ISOLATION_LEVEL;varchar(20);;;Sim;
+Catálogo e reutilização;ASSET;ASSET_STATUS;varchar(32);;;Não;
+Catálogo e reutilização;ASSET;PUBLISHED_VIA;varchar(25);;;Sim;
+Catálogo e reutilização;ASSET;VERSION_NUMBER;int;;;Não;
+Catálogo e reutilização;ASSET;CREATED_AT;datetime2;;;Não;
+Catálogo e reutilização;ASSET;SUBMITTED_AT;datetime2;;;Sim;
+Catálogo e reutilização;ASSET;PUBLISHED_AT;datetime2;;;Sim;
+Catálogo e reutilização;ASSETATTACHMENT;ATTACHMENT_ID;int;Sim;;Não;
+Catálogo e reutilização;ASSETATTACHMENT;ASSET_ID;int;;Sim;Não;ASSET.ASSET_ID
+Catálogo e reutilização;ASSETATTACHMENT;FILE_NAME;nvarchar(255);;;Não;
+Catálogo e reutilização;ASSETATTACHMENT;STORAGE_LOCATOR;nvarchar(700);;;Não;
+Catálogo e reutilização;ASSETATTACHMENT;ADDED_AT;datetime2;;;Não;
+Catálogo e reutilização;ASSETTECH;ASSET_ID;int;Sim;Sim;Não;ASSET.ASSET_ID
+Catálogo e reutilização;ASSETTECH;TECHNOLOGY_ID;int;Sim;Sim;Não;TECHNOLOGY.TECHNOLOGY_ID
+Catálogo e reutilização;ASSETUSECASELINK;LINK_ID;int;Sim;;Não;
+Catálogo e reutilização;ASSETUSECASELINK;USE_CASE_ID;int;;Sim;Não;USECASE.USE_CASE_ID
+Catálogo e reutilização;ASSETUSECASELINK;ASSET_ID;int;;Sim;Não;ASSET.ASSET_ID
+Catálogo e reutilização;ASSETUSECASELINK;ASSOCIATION_DATE;datetime2;;;Não;
+Catálogo e reutilização;ASSETVERSION;VERSION_ID;int;Sim;;Não;
+Catálogo e reutilização;ASSETVERSION;ASSET_ID;int;;Sim;Não;ASSET.ASSET_ID
+Catálogo e reutilização;ASSETVERSION;VERSION_NUMBER;int;;;Não;
+Catálogo e reutilização;ASSETVERSION;SNAPSHOT;nvarchar(max);;;Não;
+Catálogo e reutilização;ASSETVERSION;CAPTURED_AT;datetime2;;;Não;
+Catálogo e reutilização;ASSETVERSION;AUTHOR_USER_ID;int;;Sim;Não;USER.USER_ID
+Catálogo e reutilização;ASSETVERSION;SUGGESTION_ID;int;;Sim;Sim;IMPROVEMENTSUGGESTION.SUGGESTION_ID
+Comentários e votos;COMMENT;COMMENT_ID;int;Sim;;Não;
+Comentários e votos;COMMENT;USER_ID;int;;Sim;Não;USER.USER_ID
+Comentários e votos;COMMENT;USE_CASE_ID;int;;Sim;Sim;USECASE.USE_CASE_ID
+Comentários e votos;COMMENT;ASSET_ID;int;;Sim;Sim;ASSET.ASSET_ID
+Comentários e votos;COMMENT;PARENT_COMMENT_ID;int;;Sim;Sim;COMMENT.COMMENT_ID
+Comentários e votos;COMMENT;CONTENT;nvarchar(max);;;Não;
+Comentários e votos;COMMENT;VISIBILITY;varchar(12);;;Não;
+Comentários e votos;COMMENT;CREATED_AT;datetime2;;;Não;
+Funcionalidades opcionais;CONVERSATIONMESSAGE;MESSAGE_ID;int;Sim;;Não;
+Funcionalidades opcionais;CONVERSATIONMESSAGE;SESSION_ID;int;;Sim;Não;CONVERSATIONSESSION.SESSION_ID
+Funcionalidades opcionais;CONVERSATIONMESSAGE;SENDER_ROLE;varchar(12);;;Não;
+Funcionalidades opcionais;CONVERSATIONMESSAGE;CONTENT;nvarchar(max);;;Não;
+Funcionalidades opcionais;CONVERSATIONMESSAGE;CREATED_AT;datetime2;;;Não;
+Funcionalidades opcionais;CONVERSATIONSESSION;SESSION_ID;int;Sim;;Não;
+Funcionalidades opcionais;CONVERSATIONSESSION;USER_ID;int;;Sim;Não;USER.USER_ID
+Funcionalidades opcionais;CONVERSATIONSESSION;STARTED_AT;datetime2;;;Não;
+Funcionalidades opcionais;CONVERSATIONSESSION;EXPIRES_AT;datetime2;;;Sim;
+Ranking, formação e notícias;COURSE;COURSE_ID;int;Sim;;Não;
+Ranking, formação e notícias;COURSE;COURSE_TITLE;nvarchar(200);;;Não;
+Ranking, formação e notícias;COURSE;COURSE_URL;nvarchar(700);;;Não;
+Ranking, formação e notícias;COURSE;PLATFORM;nvarchar(70);;;Não;
+Ranking, formação e notícias;COURSE;CATEGORY;nvarchar(120);;;Não;
+Ranking, formação e notícias;COURSE;ADDED_BY_USER_ID;int;;Sim;Não;USER.USER_ID
+Ranking, formação e notícias;COURSE;ADDED_AT;datetime2;;;Não;
+Ranking, formação e notícias;COURSE;IS_ACTIVE;bit;;;Não;
+Submissão e auditoria;IMPROVEMENTSUGGESTION;SUGGESTION_ID;int;Sim;;Não;
+Submissão e auditoria;IMPROVEMENTSUGGESTION;AUTHOR_USER_ID;int;;Sim;Não;USER.USER_ID
+Submissão e auditoria;IMPROVEMENTSUGGESTION;USE_CASE_ID;int;;Sim;Sim;USECASE.USE_CASE_ID
+Submissão e auditoria;IMPROVEMENTSUGGESTION;ASSET_ID;int;;Sim;Sim;ASSET.ASSET_ID
+Submissão e auditoria;IMPROVEMENTSUGGESTION;DESCRIPTION;nvarchar(max);;;Não;
+Submissão e auditoria;IMPROVEMENTSUGGESTION;PROPOSED_CHANGES;nvarchar(max);;;Não;
+Submissão e auditoria;IMPROVEMENTSUGGESTION;STATUS;varchar(32);;;Não;
+Submissão e auditoria;IMPROVEMENTSUGGESTION;CREATED_AT;datetime2;;;Não;
+Submissão e auditoria;IMPROVEMENTSUGGESTION;APPLIED_AT;datetime2;;;Sim;
+Funcionalidades opcionais;ITEMSHARE;SHARE_ID;int;Sim;;Não;
+Funcionalidades opcionais;ITEMSHARE;USER_ID;int;;Sim;Não;USER.USER_ID
+Funcionalidades opcionais;ITEMSHARE;USE_CASE_ID;int;;Sim;Sim;USECASE.USE_CASE_ID
+Funcionalidades opcionais;ITEMSHARE;ASSET_ID;int;;Sim;Sim;ASSET.ASSET_ID
+Funcionalidades opcionais;ITEMSHARE;SHARED_AT;datetime2;;;Não;
+Funcionalidades opcionais;ITEMVIEW;VIEW_ID;int;Sim;;Não;
+Funcionalidades opcionais;ITEMVIEW;VIEWER_USER_ID;int;;Sim;Não;USER.USER_ID
+Funcionalidades opcionais;ITEMVIEW;USE_CASE_ID;int;;Sim;Sim;USECASE.USE_CASE_ID
+Funcionalidades opcionais;ITEMVIEW;ASSET_ID;int;;Sim;Sim;ASSET.ASSET_ID
+Funcionalidades opcionais;ITEMVIEW;VIEWED_AT;datetime2;;;Não;
+Ranking, formação e notícias;MODELCONTRIBUTION;CONTRIBUTION_ID;int;Sim;;Não;
+Ranking, formação e notícias;MODELCONTRIBUTION;MODEL_ID;int;;Sim;Não;AIMODEL.MODEL_ID
+Ranking, formação e notícias;MODELCONTRIBUTION;AUTHOR_USER_ID;int;;Sim;Não;USER.USER_ID
+Ranking, formação e notícias;MODELCONTRIBUTION;MODERATOR_USER_ID;int;;Sim;Sim;USER.USER_ID
+Ranking, formação e notícias;MODELCONTRIBUTION;BODY;nvarchar(max);;;Não;
+Ranking, formação e notícias;MODELCONTRIBUTION;RESPONSE;nvarchar(max);;;Sim;
+Ranking, formação e notícias;MODELCONTRIBUTION;VISIBILITY;varchar(12);;;Não;
+Ranking, formação e notícias;MODELCONTRIBUTION;CREATED_AT;datetime2;;;Não;
+Ranking, formação e notícias;MODELCONTRIBUTION;REVIEWED_AT;datetime2;;;Sim;
+Ranking, formação e notícias;NEWSARTICLE;NEWS_ID;int;Sim;;Não;
+Ranking, formação e notícias;NEWSARTICLE;NEWS_TITLE;nvarchar(200);;;Não;
+Ranking, formação e notícias;NEWSARTICLE;SUMMARY;nvarchar(max);;;Não;
+Ranking, formação e notícias;NEWSARTICLE;CATEGORY;nvarchar(120);;;Não;
+Ranking, formação e notícias;NEWSARTICLE;SOURCE_URL;nvarchar(700);;;Não;
+Ranking, formação e notícias;NEWSARTICLE;CURATOR_USER_ID;int;;Sim;Não;USER.USER_ID
+Ranking, formação e notícias;NEWSARTICLE;PUBLISHED_AT;datetime2;;;Não;
+Ranking, formação e notícias;NEWSARTICLE;IS_VISIBLE;bit;;;Não;
+Ranking, formação e notícias;NEWSCONTRIBUTION;CONTRIBUTION_ID;int;Sim;;Não;
+Ranking, formação e notícias;NEWSCONTRIBUTION;NEWS_ID;int;;Sim;Não;NEWSARTICLE.NEWS_ID
+Ranking, formação e notícias;NEWSCONTRIBUTION;AUTHOR_USER_ID;int;;Sim;Não;USER.USER_ID
+Ranking, formação e notícias;NEWSCONTRIBUTION;MODERATOR_USER_ID;int;;Sim;Sim;USER.USER_ID
+Ranking, formação e notícias;NEWSCONTRIBUTION;BODY;nvarchar(max);;;Não;
+Ranking, formação e notícias;NEWSCONTRIBUTION;RESPONSE;nvarchar(max);;;Sim;
+Ranking, formação e notícias;NEWSCONTRIBUTION;VISIBILITY;varchar(12);;;Não;
+Ranking, formação e notícias;NEWSCONTRIBUTION;CREATED_AT;datetime2;;;Não;
+Ranking, formação e notícias;NEWSCONTRIBUTION;REVIEWED_AT;datetime2;;;Sim;
+Submissão e auditoria;NOTIFICATION;NOTIFICATION_ID;int;Sim;;Não;
+Submissão e auditoria;NOTIFICATION;USER_ID;int;;Sim;Não;USER.USER_ID
+Submissão e auditoria;NOTIFICATION;SUBMISSION_ID;int;;Sim;Sim;SUBMISSION.SUBMISSION_ID
+Submissão e auditoria;NOTIFICATION;COMMENT_ID;int;;Sim;Sim;COMMENT.COMMENT_ID
+Submissão e auditoria;NOTIFICATION;MODEL_CONTRIBUTION_ID;int;;Sim;Sim;MODELCONTRIBUTION.CONTRIBUTION_ID
+Submissão e auditoria;NOTIFICATION;EVENT_TYPE;nvarchar(60);;;Não;
+Submissão e auditoria;NOTIFICATION;MESSAGE;nvarchar(max);;;Não;
+Submissão e auditoria;NOTIFICATION;CREATED_AT;datetime2;;;Não;
+Submissão e auditoria;NOTIFICATION;SENT_AT;datetime2;;;Sim;
+Submissão e auditoria;NOTIFICATION;READ_AT;datetime2;;;Sim;
+Funcionalidades opcionais;ONEPAGEREXPORT;EXPORT_ID;int;Sim;;Não;
+Funcionalidades opcionais;ONEPAGEREXPORT;USE_CASE_ID;int;;Sim;Não;USECASE.USE_CASE_ID
+Funcionalidades opcionais;ONEPAGEREXPORT;GENERATED_BY_USER_ID;int;;Sim;Não;USER.USER_ID
+Funcionalidades opcionais;ONEPAGEREXPORT;GENERATED_AT;datetime2;;;Não;
+Identidade e papéis;PRACTICE;PRACTICE_ID;int;Sim;;Não;
+Identidade e papéis;PRACTICE;PRACTICE_NAME;nvarchar(120);;;Não;
+Identidade e papéis;PRACTICE;LEADER_USER_ID;int;;Sim;Sim;USER.USER_ID
+Identidade e papéis;ROLE;ROLE_ID;int;Sim;;Não;
+Identidade e papéis;ROLE;ROLE_NAME;nvarchar(80);;;Não;
+Identidade e papéis;SERVICELINE;SERVICE_LINE_ID;int;Sim;;Não;
+Identidade e papéis;SERVICELINE;SERVICE_LINE_NAME;nvarchar(120);;;Não;
+Identidade e papéis;SERVICELINE;LEADER_USER_ID;int;;Sim;Sim;USER.USER_ID
+Funcionalidades opcionais;SHARERECIPIENT;SHARE_ID;int;Sim;Sim;Não;ITEMSHARE.SHARE_ID
+Funcionalidades opcionais;SHARERECIPIENT;RECIPIENT_EMAIL;nvarchar(254);Sim;;Não;
+Submissão e auditoria;SUBMISSION;SUBMISSION_ID;int;Sim;;Não;
+Submissão e auditoria;SUBMISSION;USE_CASE_ID;int;;Sim;Sim;USECASE.USE_CASE_ID
+Submissão e auditoria;SUBMISSION;ASSET_ID;int;;Sim;Sim;ASSET.ASSET_ID
+Submissão e auditoria;SUBMISSION;SUGGESTION_ID;int;;Sim;Sim;IMPROVEMENTSUGGESTION.SUGGESTION_ID
+Submissão e auditoria;SUBMISSION;REQUESTED_BY_USER_ID;int;;Sim;Não;USER.USER_ID
+Submissão e auditoria;SUBMISSION;PRACTICE_ID;int;;Sim;Sim;PRACTICE.PRACTICE_ID
+Submissão e auditoria;SUBMISSION;SERVICE_LINE_ID;int;;Sim;Sim;SERVICELINE.SERVICE_LINE_ID
+Submissão e auditoria;SUBMISSION;ROUTE;varchar(24);;;Não;
+Submissão e auditoria;SUBMISSION;STARTED_AT;datetime2;;;Não;
+Submissão e auditoria;SUGGESTIONCOMMENT;COMMENT_ID;int;Sim;;Não;
+Submissão e auditoria;SUGGESTIONCOMMENT;SUGGESTION_ID;int;;Sim;Não;IMPROVEMENTSUGGESTION.SUGGESTION_ID
+Submissão e auditoria;SUGGESTIONCOMMENT;AUTHOR_USER_ID;int;;Sim;Não;USER.USER_ID
+Submissão e auditoria;SUGGESTIONCOMMENT;CONTENT;nvarchar(max);;;Não;
+Submissão e auditoria;SUGGESTIONCOMMENT;CREATED_AT;datetime2;;;Não;
+Catálogo e reutilização;TECHNOLOGY;TECHNOLOGY_ID;int;Sim;;Não;
+Catálogo e reutilização;TECHNOLOGY;TECHNOLOGY_NAME;nvarchar(100);;;Não;
+Catálogo e reutilização;USECASE;USE_CASE_ID;int;Sim;;Não;
+Catálogo e reutilização;USECASE;OWNER_USER_ID;int;;Sim;Não;USER.USER_ID
+Catálogo e reutilização;USECASE;MODEL_ID;int;;Sim;Sim;AIMODEL.MODEL_ID
+Catálogo e reutilização;USECASE;PRACTICE_ID;int;;Sim;Sim;PRACTICE.PRACTICE_ID
+Catálogo e reutilização;USECASE;SERVICE_LINE_ID;int;;Sim;Sim;SERVICELINE.SERVICE_LINE_ID
+Catálogo e reutilização;USECASE;PARENT_USE_CASE_ID;int;;Sim;Sim;USECASE.USE_CASE_ID
+Catálogo e reutilização;USECASE;DERIVED_FROM_SUGGESTION_ID;int;;Sim;Sim;IMPROVEMENTSUGGESTION.SUGGESTION_ID
+Catálogo e reutilização;USECASE;USE_CASE_TITLE;nvarchar(150);;;Sim;
+Catálogo e reutilização;USECASE;DESCRIPTION;nvarchar(max);;;Sim;
+Catálogo e reutilização;USECASE;PURPOSE;nvarchar(max);;;Sim;
+Catálogo e reutilização;USECASE;OUTCOME;nvarchar(max);;;Sim;
+Catálogo e reutilização;USECASE;EFFORT_LEVEL;varchar(12);;;Sim;
+Catálogo e reutilização;USECASE;DECK_URL;nvarchar(500);;;Sim;
+Catálogo e reutilização;USECASE;ORIGIN_ACCOUNT;nvarchar(175);;;Sim;
+Catálogo e reutilização;USECASE;USE_CASE_STATUS;varchar(32);;;Não;
+Catálogo e reutilização;USECASE;PUBLISHED_VIA;varchar(25);;;Sim;
+Catálogo e reutilização;USECASE;VERSION_NUMBER;int;;;Não;
+Catálogo e reutilização;USECASE;CREATED_AT;datetime2;;;Não;
+Catálogo e reutilização;USECASE;SUBMITTED_AT;datetime2;;;Sim;
+Catálogo e reutilização;USECASE;PUBLISHED_AT;datetime2;;;Sim;
+Catálogo e reutilização;USECASEATTACHMENT;ATTACHMENT_ID;int;Sim;;Não;
+Catálogo e reutilização;USECASEATTACHMENT;USE_CASE_ID;int;;Sim;Não;USECASE.USE_CASE_ID
+Catálogo e reutilização;USECASEATTACHMENT;FILE_NAME;nvarchar(255);;;Não;
+Catálogo e reutilização;USECASEATTACHMENT;STORAGE_LOCATOR;nvarchar(700);;;Não;
+Catálogo e reutilização;USECASEATTACHMENT;ADDED_AT;datetime2;;;Não;
+Catálogo e reutilização;USECASETECH;USE_CASE_ID;int;Sim;Sim;Não;USECASE.USE_CASE_ID
+Catálogo e reutilização;USECASETECH;TECHNOLOGY_ID;int;Sim;Sim;Não;TECHNOLOGY.TECHNOLOGY_ID
+Catálogo e reutilização;USECASEVERSION;VERSION_ID;int;Sim;;Não;
+Catálogo e reutilização;USECASEVERSION;USE_CASE_ID;int;;Sim;Não;USECASE.USE_CASE_ID
+Catálogo e reutilização;USECASEVERSION;VERSION_NUMBER;int;;;Não;
+Catálogo e reutilização;USECASEVERSION;SNAPSHOT;nvarchar(max);;;Não;
+Catálogo e reutilização;USECASEVERSION;CAPTURED_AT;datetime2;;;Não;
+Catálogo e reutilização;USECASEVERSION;AUTHOR_USER_ID;int;;Sim;Não;USER.USER_ID
+Catálogo e reutilização;USECASEVERSION;SUGGESTION_ID;int;;Sim;Sim;IMPROVEMENTSUGGESTION.SUGGESTION_ID
+Identidade e papéis;USER;USER_ID;int;Sim;;Não;
+Identidade e papéis;USER;USERNAME;nvarchar(80);;;Não;
+Identidade e papéis;USER;EMAIL;nvarchar(254);;;Não;
+Identidade e papéis;USER;FULL_NAME;nvarchar(150);;;Não;
+Identidade e papéis;USER;AUTH_MODE;varchar(8);;;Não;
+Identidade e papéis;USER;EXT_SUBJECT;nvarchar(255);;;Sim;
+Identidade e papéis;USER;PASSWORD_HASH;nvarchar(255);;;Sim;
+Identidade e papéis;USER;AVATAR_URL;nvarchar(500);;;Sim;
+Identidade e papéis;USER;IS_ACTIVE;bit;;;Não;
+Identidade e papéis;USER;DEPARTED_AT;datetime2;;;Sim;
+Identidade e papéis;USER;PRACTICE_ID;int;;Sim;Sim;PRACTICE.PRACTICE_ID
+Identidade e papéis;USER;SERVICE_LINE_ID;int;;Sim;Sim;SERVICELINE.SERVICE_LINE_ID
+Identidade e papéis;USERROLE;USER_ID;int;Sim;Sim;Não;USER.USER_ID
+Identidade e papéis;USERROLE;ROLE_ID;int;Sim;Sim;Não;ROLE.ROLE_ID
+Identidade e papéis;USERROLE;ASSIGNED_AT;datetime2;;;Não;
+Identidade e papéis;USERROLE;ASSIGNED_BY;int;;Sim;Sim;USER.USER_ID
+Comentários e votos;VOTE;VOTE_ID;int;Sim;;Não;
+Comentários e votos;VOTE;USER_ID;int;;Sim;Não;USER.USER_ID
+Comentários e votos;VOTE;USE_CASE_ID;int;;Sim;Sim;USECASE.USE_CASE_ID
+Comentários e votos;VOTE;ASSET_ID;int;;Sim;Sim;ASSET.ASSET_ID
+Comentários e votos;VOTE;VOTED_AT;datetime2;;;Não;
